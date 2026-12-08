@@ -29,6 +29,8 @@
 
 ### Fixed
 
+- `SidebarNav` is now exported from the `navigation` entry point. It was only in the root entry, which also loads the JsonForms renderers, so an app using it for its shell bundled JsonForms and its dependencies (about 108 kB gzipped in an app that uses no forms).
+
 ## [v0.8.0] - 2026-11-02
 
 ### Added

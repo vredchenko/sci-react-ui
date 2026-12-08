@@ -10,6 +10,7 @@
 - `DiamondDSIntegrations.skipWhileSkeleton(callback)` wraps an MRT row/cell/checkbox props callback so it is skipped while skeleton rows show.
 - _SidebarNav_ `topSpacing` and `bottomSpacing` props set the space above the navigation and below the pinned footer. Without them, the default Toolbar-height spacer stays.
 - Exported Lucide-based icons (`HomeIcon`, `SettingsIcon` and others), `LucideIcon` and the `iconSizes` scale. Icons remain tree-shakeable.
+- Favicon files in `dist/favicon/` (exported as `@diamondlightsource/sci-react-ui/favicon/*`): `favicon.svg`, `favicon-256.png` and `apple-touch-icon.png`. `logo-short.svg` has no `viewBox` and 5px of margin round the disc, so as a favicon it fills only 80% of the tab; these are cropped to the disc. `logo-short.svg` itself is unchanged, so logos in the Navbar keep their size.
 
 ### Changed
 

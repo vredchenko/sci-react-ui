@@ -29,6 +29,8 @@
 
 ### Fixed
 
+- The published type declarations for _Breadcrumbs_ and `DiamondDSTheme` imported `types/links` and `components/controls/ImageColourSchemeSwitch`, which do not resolve in a consuming app. With `skipLibCheck` off that was a TS2307 error; with it on, `Breadcrumbs`' `path` and the theme's `logos` were typed `any`. They now use relative imports, and `CustomLink` is emitted to `dist/types/links.d.ts`.
+
 ## [v0.8.0] - 2026-11-02
 
 ### Added
